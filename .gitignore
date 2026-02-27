@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 data/tasks.db
+data/tasks.db-*
 data/supervisor.pid
 data/logs/*
 data/artifacts/*
