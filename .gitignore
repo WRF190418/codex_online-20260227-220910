@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+data/tasks.db
+data/supervisor.pid
+data/logs/*
+data/artifacts/*
+!data/logs/.gitkeep
+!data/artifacts/.gitkeep
